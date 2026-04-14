@@ -10,7 +10,7 @@ docker cp rok_przestepny.sql oracle23ai:/tmp/
 ```
 
 ```
-docker exec -it oracle23ai sqlplus sys/TwojeHaslo123@FREEPDB1 as sysdba
+docker exec -it oracle23ai sqlplus "sys/TwojeHaslo123@FREEPDB1 as sysdba"
 ```
 
 SQL> @/tmp/hello.sql
